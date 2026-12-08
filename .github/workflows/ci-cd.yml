@@ -51,5 +51,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/abdelmoumen-nedjar-cicd-lab:latest
-            ghcr.io/${{ github.repository_owner }}/abdelmoumen-nedjar-cicd-lab:${{ github.sha }}
+            ghcr.io/moumennjr/abdelmoumen-nedjar-cicd-lab:latest
+            ghcr.io/moumennjr/abdelmoumen-nedjar-cicd-lab:${{ github.sha }}
